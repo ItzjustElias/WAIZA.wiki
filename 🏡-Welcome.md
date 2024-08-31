@@ -1,4 +1,4 @@
-![](https://imgur.com/a/KPrCSzI)
+![](https://imgur.com/XBCJqHt)
 
 # ZoomMod Wiki
 ### Welcome to the ZoomMod Wiki!
